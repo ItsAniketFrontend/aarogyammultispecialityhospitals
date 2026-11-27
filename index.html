@@ -72,15 +72,21 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="topbar">
-    <div class="container">
-      <div class="topbar-group">
-        <span class="topbar-item is-urgent"><i class="ph ph-siren" aria-hidden="true"></i>Emergency <a href="tel:+919529549090">+91 95295 49090</a></span>
-        <span class="topbar-item"><i class="ph ph-ambulance" aria-hidden="true"></i>Ambulance <a href="tel:+919829059371">+91 98290 59371</a></span>
+  <!-- Masthead: accreditations and hotlines, always first on the page -->
+  <div class="masthead">
+    <div class="container masthead-inner">
+      <div class="mast-logos" aria-label="Accreditations and government schemes">
+        <img src="assets/img/accreditation/rohini.jpg" alt="ROHINI, Registry of Hospitals in Network of Insurance" width="329" height="76">
+        <img src="assets/img/accreditation/aarogyam-seva-sansthan.webp" alt="Aarogyam Seva Sansthan, Jaipur" width="1162" height="1220">
+        <img src="assets/img/accreditation/iaf.png" alt="IAF, member of Multilateral Recognition Arrangement" width="544" height="346">
+        <img src="assets/img/accreditation/egac.png" alt="EGAC accreditation" width="350" height="380">
+        <img src="assets/img/accreditation/qro.png" alt="Quality Research Organization" width="201" height="159">
+        <img src="assets/img/accreditation/maa-voucher-yojana.webp" alt="Pradhan Mantri Surakshit Matritva Abhiyan, Maa Voucher Yojana" width="469" height="557">
+        <img src="assets/img/accreditation/iso-9001-2015.webp" alt="ISO 9001:2015 certified" width="443" height="533">
       </div>
-      <div class="topbar-group topbar-meta">
-        <span class="topbar-item"><i class="ph ph-certificate" aria-hidden="true"></i>ISO 9001:2015 accredited</span>
-        <span class="topbar-item"><i class="ph ph-identification-card" aria-hidden="true"></i>Government health schemes accepted</span>
+      <div class="hotlines">
+        <a class="hotline hotline--emergency" href="tel:+919529549090"><i class="ph-fill ph-siren" aria-hidden="true"></i><span><small>Emergency</small><strong>+91 95295 49090</strong></span></a>
+        <a class="hotline hotline--ambulance" href="tel:+919829059371"><i class="ph-fill ph-ambulance" aria-hidden="true"></i><span><small>Ambulance</small><strong>+91 98290 59371</strong></span></a>
       </div>
     </div>
   </div>
@@ -88,7 +94,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Aarogyam Hospitals home">
+      <a class="brand bar-brand" href="/" aria-label="Aarogyam Hospitals home">
         <img src="assets/img/brand/logo.png" alt="Aarogyam Hospitals" width="300" height="80">
       </a>
 
@@ -194,21 +200,6 @@
       </div>
     </section>
 
-    <section class="accred" aria-label="Accreditations and schemes">
-      <div class="container accred-inner">
-        <p class="accred-label">Certified, accredited and part of government health schemes</p>
-        <div class="accred-logos">
-          <img src="assets/img/accreditation/iso-9001-2015.webp" alt="ISO 9001:2015 certification" width="500" height="577" loading="lazy">
-          <img src="assets/img/accreditation/iaf.png" alt="IAF, member of Multilateral Recognition Arrangement" width="600" height="600" loading="lazy">
-          <img src="assets/img/accreditation/egac.png" alt="EGAC accreditation" width="500" height="419" loading="lazy">
-          <img src="assets/img/accreditation/qro.png" alt="Quality Research Organization" width="216" height="182" loading="lazy">
-          <img src="assets/img/accreditation/rohini.jpg" alt="ROHINI registered hospital" width="447" height="117" loading="lazy">
-          <img src="assets/img/accreditation/maa-voucher-yojana.webp" alt="Pradhan Mantri Surakshit Matritva Abhiyan, Maa Voucher Yojana" width="514" height="597" loading="lazy">
-          <img src="assets/img/accreditation/aarogyam-seva-sansthan.webp" alt="Aarogyam Seva Sansthan, Jaipur" width="1254" height="1254" loading="lazy">
-        </div>
-      </div>
-    </section>
-
     <!-- About -->
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about-grid">
@@ -249,7 +240,7 @@
     </section>
 
     <!-- Doctors: arched windows, like the Hawa Mahal facade -->
-    <section class="section doctors" id="doctors" aria-labelledby="doctors-title">
+    <section class="section doctors is-dark" id="doctors" aria-labelledby="doctors-title">
       <div class="container">
         <div class="doctors-head">
           <div>
@@ -296,7 +287,7 @@
     </section>
 
     <!-- Why us -->
-    <section class="section why is-dark" aria-labelledby="why-title">
+    <section class="section why" aria-labelledby="why-title">
       <div class="container why-grid">
         <div class="why-aside">
           <h2 id="why-title">Why patients trust us</h2>
